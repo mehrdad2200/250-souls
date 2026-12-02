@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>250 SOULS | به چی فکر می‌کنن؟</title>
+<meta name="description" content="وارد ذهن ۲۵۰ آدم می‌شیم: جمله‌ی زیر اسم (بیو) آدم‌ها در یک ویدیوی تایپوگرافی عمودی ۹:۱۶ با موزیک، اکولایزر و ریتم.">
+<meta name="theme-color" content="#03060d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="250 SOULS | به چی فکر می‌کنن؟">
+<meta property="og:description" content="وارد ذهن ۲۵۰ آدم می‌شیم. پشت هر کلمه، یک آدم است.">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/250-souls/assets/og-image.png">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/250-souls/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/250-souls/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@200..800&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+@property --c1{syntax:'<color>';inherits:false;initial-value:#07090f}
+@property --c2{syntax:'<color>';inherits:false;initial-value:#000}
+:root{--bg:#000;--fg:#f4efe8}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);overflow:hidden;font-family:'Vazirmatn','Estedad',Tahoma,'Segoe UI',system-ui,sans-serif}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;overflow:hidden;background:#000;transform-origin:center;--acc:#9fd0ff;--pz:1}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 42%,var(--c1),var(--c2) 72%);transition:--c1 2.4s,--c2 2.4s}
+canvas{position:absolute;inset:0}
+.vig{position:absolute;inset:0;background:radial-gradient(90% 62% at 50% 50%,transparent 38%,rgba(0,0,0,.8))}
+.grain{position:absolute;inset:-100px;opacity:.1;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:gr .6s steps(5) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-40px,30px)}50%{transform:translate(30px,-50px)}75%{transform:translate(-20px,-20px)}100%{transform:translate(0,0)}}
+#fl{position:absolute;inset:0;background:var(--acc);opacity:0;mix-blend-mode:screen;pointer-events:none}
+@keyframes flash{0%{opacity:.34}100%{opacity:0}}
+#OR{position:absolute;inset:0}
+.ow{position:absolute;left:0;top:0;white-space:nowrap;font-weight:300;opacity:0;will-change:transform,opacity;text-shadow:0 0 26px var(--acc)}
+.ow.lat{font-family:'Cormorant Garamond','Vazirmatn',Georgia,serif;font-style:italic;font-weight:500}
+
+/* ===== متن‌های اصلی: فارسی RTL و راست‌چین ===== */
+.m{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;padding:0 90px;transform:scale(var(--pz))}
+.t{width:max-content;max-width:100%;line-height:1.75;font-weight:300;text-shadow:0 0 50px var(--acc);overflow-wrap:anywhere;text-wrap:balance;text-align:center}
+.t.rtl{direction:rtl}
+.t.ltr{direction:ltr}
+.t.lat{font-family:'Cormorant Garamond','Vazirmatn',Georgia,serif;font-style:italic;font-weight:400;line-height:1.35;letter-spacing:.01em}
+.rl{display:block;width:150px;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--acc),transparent);box-shadow:0 0 22px var(--acc);transform-origin:center;animation:rl 1s .35s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rl{from{opacity:0;transform:scaleX(0)}to{opacity:.9;transform:scaleX(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(60px);filter:blur(18px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes zoom{from{opacity:0;transform:scale(1.25);filter:blur(22px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes fade{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:blur(0)}}
+@keyframes drift{0%{opacity:0;transform:translateX(-90px)}25%{opacity:1}100%{opacity:1;transform:translateX(90px)}}
+@keyframes tilt{from{opacity:0;transform:perspective(900px) rotateX(55deg) translateY(80px)}to{opacity:1;transform:perspective(900px)}}
+@keyframes pulse{from{text-shadow:0 0 30px var(--acc)}to{text-shadow:0 0 90px var(--acc),0 0 20px var(--acc)}}
+@keyframes out{to{opacity:0;filter:blur(10px)}}
+.v-rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both,out .4s var(--o) forwards}
+.v-words{animation:out .4s var(--o) forwards}
+.v-zoom{animation:zoom 1.2s cubic-bezier(.2,.7,.2,1) both,out .4s var(--o) forwards}
+.v-fade{animation:fade 1.6s ease both,out .5s var(--o) forwards}
+.v-drift{animation:drift var(--d) linear both,out .5s var(--o) forwards}
+.v-tilt{animation:tilt 1.2s cubic-bezier(.2,.7,.2,1) both,out .4s var(--o) forwards}
+.v-glow{animation:rise 1.1s both,pulse 2s ease-in-out infinite alternate,out .4s var(--o) forwards}
+.rl{animation-name:rl,out;animation-duration:1s,.4s;animation-delay:.35s,var(--o);animation-fill-mode:both,forwards;animation-timing-function:cubic-bezier(.2,.7,.2,1),ease}
+.w{display:inline-block;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.em{display:inline-block;animation:emp .5s cubic-bezier(.2,.9,.3,1) var(--dl) both}
+@keyframes emp{from{opacity:0;transform:scale(2.4);filter:blur(10px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+.e{position:absolute;inset:0;display:grid;place-items:center;font-size:var(--s);line-height:1.1;text-align:center;padding:0 60px;animation:pop .31s cubic-bezier(.2,.9,.3,1) both}
+.e::before{content:'';position:absolute;left:50%;top:50%;width:1000px;height:1000px;margin:-500px;background:radial-gradient(circle,var(--acc),transparent 62%);opacity:.32;z-index:-1}
+.e.dot{font-weight:800;color:var(--acc);font-size:320px}
+@keyframes pop{0%{opacity:0;transform:scale(.4);filter:blur(24px)}30%{opacity:1;transform:scale(1.18);filter:blur(0)}100%{opacity:1;transform:scale(1)}}
+
+/* ===== HUD: نوار فصل‌ها و عنوان فصل ===== */
+#hud{position:absolute;left:0;right:0;top:0;z-index:3;opacity:0;transition:opacity 1s;pointer-events:none}
+#hud.on{opacity:1}
+#hseg{position:absolute;left:80px;right:80px;top:96px;display:flex;direction:rtl;gap:10px}
+.sg{flex:1;height:5px;border-radius:5px;background:rgba(255,255,255,.14);overflow:hidden}
+.sg i{display:block;width:100%;height:100%;background:var(--acc);box-shadow:0 0 14px var(--acc);transform-origin:right center;transform:scaleX(0)}
+#hch{position:absolute;left:80px;right:80px;top:128px;direction:rtl;display:flex;align-items:center;gap:16px;font-size:34px;font-weight:500;opacity:0}
+#hch.go{animation:hin 1s 2.1s both}
+@keyframes hin{from{opacity:0;transform:translateY(-14px)}to{opacity:.85;transform:none}}
+#hch b{display:inline-grid;place-items:center;min-width:56px;height:56px;border-radius:50%;border:2px solid var(--acc);color:var(--acc);font-weight:800;font-size:30px;box-shadow:0 0 24px -4px var(--acc)}
+#cc{position:absolute;left:60px;right:60px;top:300px;z-index:3;text-align:center;direction:rtl;opacity:0;pointer-events:none}
+#cc b{display:block;font-size:170px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:2.5px var(--acc);filter:drop-shadow(0 0 24px var(--acc))}
+#cc span{display:block;margin-top:10px;font-size:62px;font-weight:500;text-shadow:0 0 40px var(--acc)}
+#cc.go{animation:ccin 2.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes ccin{0%{opacity:0;transform:translateY(40px) scale(1.08);filter:blur(18px)}16%{opacity:1;transform:none;filter:blur(0)}78%{opacity:1;transform:none;filter:blur(0)}100%{opacity:0;transform:translateY(-26px);filter:blur(10px)}}
+
+/* ===== اینترو ===== */
+#IN{position:absolute;inset:0}
+#ln{position:absolute;left:50%;top:760px;height:3px;width:0;margin-top:-2px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#fff,transparent);box-shadow:0 0 34px 8px rgba(160,200,255,.55);animation:ln 1.25s ease-out forwards}
+@keyframes ln{0%{width:0;opacity:0}30%{opacity:1}100%{width:900px;opacity:1}}
+.ih{position:absolute;left:60px;right:60px;text-align:center;direction:rtl;font-weight:300;line-height:1.5;text-shadow:0 0 50px var(--acc)}
+.ih>div{margin:4px 0}
+.ih.bold{font-weight:800;line-height:1.05}
+.ih.slam{animation:slam .9s cubic-bezier(.2,.8,.2,1) both}
+.ih.acc{color:var(--acc);text-shadow:0 0 60px var(--acc)}
+@keyframes slam{0%{opacity:0;transform:scale(2);filter:blur(30px)}55%{opacity:1;transform:scale(.97);filter:blur(0)}100%{opacity:1;transform:scale(1)}}
+.iw{display:inline-block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.iw.gl{font-weight:800;color:#fff;animation-name:rise,gp;animation-duration:.9s,1.6s;animation-iteration-count:1,infinite;animation-direction:normal,alternate;animation-fill-mode:both,none;animation-timing-function:cubic-bezier(.2,.7,.2,1),ease-in-out}
+@keyframes gp{from{text-shadow:0 0 20px var(--acc)}to{text-shadow:0 0 70px var(--acc),0 0 14px var(--acc)}}
+.x{animation:out .6s forwards !important}
+.shk{animation:shake .45s linear}
+@keyframes shake{0%,100%{transform:translate(0,0)}20%{transform:translate(-14px,8px)}40%{transform:translate(12px,-10px)}60%{transform:translate(-8px,-6px)}80%{transform:translate(6px,8px)}}
+.ps{position:absolute;left:0;white-space:nowrap;opacity:0;animation:ps 1.7s linear both;text-shadow:0 0 40px var(--acc);font-weight:300}
+@keyframes ps{0%{transform:translateX(1300px);opacity:0;filter:blur(10px)}20%{opacity:1;filter:blur(0)}80%{opacity:1}100%{transform:translateX(-1300px);opacity:0;filter:blur(10px)}}
+.ti{position:absolute;inset:0;display:grid;place-content:center;text-align:center;direction:ltr;font-weight:800;font-size:270px;line-height:1.02;letter-spacing:.05em;color:#fff;text-shadow:0 2px 0 #dcdcdc,0 4px 0 #bdbdbd,0 6px 0 #9c9c9c,0 8px 0 #7c7c7c,0 10px 0 #5a5a5a,0 12px 0 #3c3c3c,0 32px 46px rgba(0,0,0,.75),0 0 100px var(--acc)}
+.ti>div{animation:tin 2s cubic-bezier(.2,.7,.2,1) both}
+.ti>.so{animation-delay:.45s}
+.ti>#n5{font-variant-numeric:tabular-nums}
+@keyframes tin{from{opacity:0;transform:perspective(1000px) rotateX(48deg) scale(1.35);filter:blur(22px)}to{opacity:1;transform:perspective(1000px) rotateX(14deg);filter:blur(0)}}
+.sw{position:absolute;top:640px;height:650px;width:240px;left:-320px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);mix-blend-mode:screen;transform:skewX(-18deg);animation:swp 1.1s ease-in-out forwards;pointer-events:none}
+@keyframes swp{to{left:1250px}}
+.sub{position:absolute;left:90px;right:90px;top:1300px;text-align:center;font-size:66px;font-weight:300;animation:rise 1.4s both;text-shadow:0 0 40px var(--acc)}
+
+/* ===== صفحه شروع ===== */
+#foot{position:absolute;left:0;right:0;bottom:56px;z-index:4;text-align:center;direction:ltr;pointer-events:none}
+#tbar{width:520px;height:4px;margin:0 auto 14px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden}
+#tbar i{display:block;height:100%;width:100%;background:var(--acc);box-shadow:0 0 12px var(--acc);transform-origin:left center;transform:scaleX(0)}
+#tm{font-size:30px;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:.06em;opacity:.85;text-shadow:0 0 20px var(--acc)}
+#tg{margin-top:8px;font-size:22px;font-weight:300;letter-spacing:.12em;opacity:.55}
+#ctl{position:fixed;z-index:7;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(10,12,20,.62);backdrop-filter:blur(10px);border:1px solid #ffffff30;opacity:0;pointer-events:none;transition:opacity .3s;direction:ltr}
+body.live #ctl.show{opacity:1;pointer-events:auto}
+#ctl button{font:inherit;color:#fff;background:none;border:0;font-size:18px;width:38px;height:38px;cursor:pointer;border-radius:50%;padding:0;margin:0}
+#ctl button:hover{background:#ffffff22}
+#vol{width:90px;accent-color:#fff;cursor:pointer}
+#stage.paused *{animation-play-state:paused!important}
+#ui{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:radial-gradient(80% 60% at 50% 40%,#0e1a30cc,#000d);backdrop-filter:blur(8px);text-align:center;padding:env(safe-area-inset-top,0px) 24px env(safe-area-inset-bottom,0px);transition:opacity .6s}
+#ui.off{opacity:0;pointer-events:none}
+#ui .k{font-size:14px;letter-spacing:.2em;opacity:.55;margin-bottom:10px}
+#ui h1{margin:0 0 8px;font-size:54px;font-weight:800;letter-spacing:.08em;direction:ltr;text-shadow:0 0 40px #6fa8ff}
+#ui p{margin:6px 0 26px;opacity:.78;font-size:15px;line-height:2}
+#ui small{opacity:.7;font-size:13px}
+#ui button,#sd{font:inherit;cursor:pointer;color:#fff;background:#ffffff1a;border:1px solid #ffffff55;border-radius:999px;padding:12px 32px;font-size:17px;margin:0 5px;transition:background .2s}
+#ui button:hover{background:#ffffff33}
+#sd{position:fixed;z-index:6;left:12px;top:calc(env(safe-area-inset-top,0px) + 12px);padding:6px 14px;font-size:14px;opacity:.35;margin:0}
+#sd:hover{opacity:1}
+#pg{position:fixed;z-index:6;left:0;bottom:0;height:2px;width:0;background:#fff8}
+</style></head><body>
+<div id="stage"><div id="bg"></div><canvas id="cv" width="1080" height="1920"></canvas><div class="vig"></div><div id="OR"></div><div id="L"></div><div id="IN"></div><div id="hud"><div id="hseg"></div><div id="hch"><b id="hn"></b><span id="ht"></span></div></div><div id="cc"></div><div id="foot"><div id="tbar"><i></i></div><div id="tm">0:00 / 0:00</div><div id="tg">t.me/favme</div></div><div id="fl"></div><div class="grain"></div></div>
+<div id="pg"></div><div id="ctl"><button id="pp" title="توقف / پخش">⏸</button><button id="mu" title="بی‌صدا">🔊</button><input id="vol" type="range" min="0" max="1" step="0.01" value="0.9" title="صدا"><button id="rs" title="از اول">↺</button><button id="fs2" title="تمام‌صفحه">⛶</button></div>
+<div id="ui"><div><div class="k">پیش‌نمایش عمودی ۹:۱۶</div><h1>250 SOULS</h1><p>پشت هر کلمه، یک آدم است<br><small>تایپوگرافی همگام با ضرب موسیقی · مدت <span id="dur"></span><br>برای ضبط، تمام‌صفحه کنید و صدا را روشن بگذارید</small></p><button id="go">▶ شروع نمایش</button><button id="fs">⛶ تمام‌صفحه</button></div></div>
+<script>
